@@ -13,7 +13,7 @@
     "author": "Batista10",
     "website": "https://batista10.cat/",
     "license": "AGPL-3",
-    "depends": ["base", "contacts"],
+    "depends": ["base", "contacts", "field_encryption"],
     "data": [
         "security/ir.model.access.csv",
         "data/res.country.state.csv",
