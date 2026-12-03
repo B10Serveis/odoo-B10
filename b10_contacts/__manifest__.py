@@ -11,5 +11,5 @@
     "author": "Batista10",
     "website": "https://batista10.cat/",
     "license": "AGPL-3",
-    "depends": ["contacts"],
+    "depends": ["contacts", "field_encryption"],
 }
