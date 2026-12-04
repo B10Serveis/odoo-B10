@@ -12,4 +12,8 @@
     "website": "https://batista10.cat/",
     "license": "AGPL-3",
     "depends": ["contacts", "field_encryption"],
+    "data": [
+        "security/groups.xml",
+        "security/ir.model.access.csv",
+    ],
 }
