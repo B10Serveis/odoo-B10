@@ -18,6 +18,7 @@
         "security/groups.xml",
         "security/ir.model.access.csv",
         "data/res.country.state.csv",
+        "views/res_partner_view.xml",
     ],
     "installable": True,
     "application": True,
