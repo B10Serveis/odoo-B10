@@ -15,6 +15,7 @@
     "license": "AGPL-3",
     "depends": ["base", "contacts", "field_encryption"],
     "data": [
+        "security/groups.xml",
         "security/ir.model.access.csv",
         "data/res.country.state.csv",
     ],

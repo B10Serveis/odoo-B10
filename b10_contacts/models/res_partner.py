@@ -12,4 +12,5 @@ class ResPartner(models.Model):
         "res.partner.credential",
         "partner_id",
         string="Credentials",
+        groups="b10_contacts.group_credentials_reader",
     )
