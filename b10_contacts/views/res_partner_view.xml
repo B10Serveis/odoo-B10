@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright (C) 2026 Batista10 (https://batista10.cat/).
+@author: Ivan Vilata i Balaguer <ivan@batista10.cat>
+License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+-->
+
+<odoo>
+  <record id="view_partner_form_credentials" model="ir.ui.view">
+    <field name="name">b10.contacts.partner.form</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.view_partner_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//sheet/notebook" position="inside">
+        <page string="Credentials"
+              groups="b10_contacts.group_credentials_reader">
+          <field name="credential_ids">
+            <tree>
+              <field name="url" widget="CopyClipboardURL"/>
+              <field name="username" widget="CopyClipboardChar"/>
+              <field name="password" widget="CopyClipboardButton"/>
+              <field name="notes"/>
+            </tree>
+          </field>
+        </page>
+      </xpath>
+    </field>
+  </record>
+</odoo>
