@@ -18,3 +18,8 @@
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [MIG] Migrat a Odoo 19 i adaptat ``create()`` per a la creació per lots.
+
+19.0.1.3.0 (2026-12-29)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [IMP] Permet múltiples credencials relacionades amb un contacte.

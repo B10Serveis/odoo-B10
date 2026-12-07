@@ -7,7 +7,7 @@
 {
     "name": "Batista10 - Contacts",
     "summary": "Personalitzacions de contactes B10",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.3.0",
     "development_status": "Production/Stable",
     "category": "Customizations",
     "author": "Batista10",
