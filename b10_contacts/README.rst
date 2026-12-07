@@ -14,7 +14,32 @@ Forma d’ús
 Historial de canvis
 ===================
 
-17.0.0.0.0 (202X-XX-XX)
+17.0.0.5.0 (2026-12-11)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * Versió inicial.
+
+Crèdits
+=======
+
+Autors
+~~~~~~
+
+* Batista10 (https://batista10.cat/)
+
+Contribuïdors
+~~~~~~~~~~~~~
+
+* Ivan Vilata i Balaguer <ivan@batista10.cat> (https://batista10.cat/)
+
+Altres crèdits
+~~~~~~~~~~~~~~
+
+El desenvolupament d’aquest mòdul ha estat finançat per:
+
+* Batista10 (https://batista10.cat/)
+
+Mantenidors
+~~~~~~~~~~~
+
+Aquest mòdul està mantingut per Batista10 (https://batista10.cat/).
