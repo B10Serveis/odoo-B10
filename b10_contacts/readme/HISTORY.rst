@@ -13,3 +13,8 @@
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Elimina la dependència de ``b10_settings_hub``.
+
+18.0.1.3.0 (2026-12-18)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [IMP] Permet múltiples credencials relacionades amb un contacte.
