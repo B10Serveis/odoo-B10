@@ -1,3 +1,3 @@
-The development of this module has been financially supported by:
+El desenvolupament d’aquest mòdul ha estat finançat per:
 
-* Batista10
+* Batista10 (https://batista10.cat/)
