@@ -5,8 +5,8 @@
 {
     "name": "Batista10 - Contacts",
     "summary": "Personalitzacions de contactes B10",
-    "version": "16.0.0.0.0",
-    "development_status": "Alpha",
+    "version": "16.0.0.5.0",
+    "development_status": "Beta",
     "category": "Customizations",
     "author": "Batista10",
     "website": "https://batista10.cat/",
