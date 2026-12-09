@@ -18,7 +18,6 @@
     "license": "AGPL-3",
     "application": True,
     "data": [
-        "security/security.xml",
         "report/B10_purchase_order_report.xml",
         "report/B10_purchase_order.xml",
         "report/B10_purchase_quotation_report.xml",
