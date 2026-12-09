@@ -855,16 +855,6 @@ msgid "B10 - Standard purchase quotation"
 msgstr "B10 - Presupuesto de compra"
 
 #. module: b10_purchases
-#: model:res.groups,name:b10_purchases.group_b10_pwd_manager
-msgid "B10 Purchases Password Manager"
-msgstr ""
-
-#. module: b10_purchases
-#: model:res.groups,name:b10_purchases.group_b10_pwd_reader
-msgid "B10 Purchases Password Reader"
-msgstr ""
-
-#. module: b10_purchases
 #: model:ir.model,name:b10_purchases.model_res_partner
 msgid "Contact"
 msgstr "Contacto"
