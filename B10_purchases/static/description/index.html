@@ -1,0 +1,138 @@
+<div class="document" id="batista10-compres">
+<h1 class="title">Batista10 - Compres</h1>
+<p>Mòdul de compres de Batista10:</p>
+<ul class="simple">
+<li>Plantilles d'email de compres.</li>
+<li>Dissenys d'impressió de pressupost de compra i comanda de compra.</li>
+</ul>
+<div class="section" id="forma-dus">
+<h2>Forma d’ús</h2>
+<div class="section" id="installacio-de-field-encryption">
+<h3>Instal·lació de field_encryption</h3>
+<p>El mòdul <strong>field_encryption</strong> és requereix per emmagatzemar i desxifrar el camp de contrasenya de proveïdor.</p>
+<ol class="arabic">
+<li><p class="first">Clona el repositori oficial:</p>
+<pre class="code bash literal-block">
+cd /ruta/al/teu/addons
+git clone https://github.com/ShahAlamSumon/field_encryption.git
+</pre>
+</li>
+<li><p class="first">Afegeix <tt class="docutils literal">field_encryption</tt> al teu <tt class="docutils literal">addons_path</tt> del <tt class="docutils literal">odoo.conf</tt>:</p>
+<pre class="code ini literal-block">
+[options]
+addons_path = /ruta/al/teu/addons, /altres/camins, ...
+</pre>
+</li>
+<li><p class="first">Marca <strong>field_encryption</strong> com a mòdul global:</p>
+<pre class="code ini literal-block">
+[options]
+server_wide_modules = web,web_kanban_gauge,field_encryption
+</pre>
+</li>
+<li><p class="first">Genera una clau d’encriptació segura de 32 bytes en Base64. Per exemple:</p>
+<pre class="code python literal-block">
+from cryptography.fernet import Fernet
+Fernet.generate_key().decode()
+</pre>
+</li>
+<li><p class="first">Afig la clau generada al <tt class="docutils literal">odoo.conf</tt>:</p>
+<pre class="code ini literal-block">
+[options]
+encryption_key = &lt;la-teva-clau-base64-de-32-bytes&gt;
+</pre>
+</li>
+<li><p class="first">Reinicia Odoo i comprova que el mòdul <strong>field_encryption</strong> aparegui a la llista d’Apps.</p>
+</li>
+</ol>
+<p>Un cop fet això, podràs instal·lar <strong>Batista10 - Compres</strong> amb la funcionalitat d’encriptació activada.</p>
+</div>
+</div>
+<div class="section" id="historial-de-canvis">
+<h2>Historial de canvis</h2>
+<div class="section" id="section-1">
+<h3>16.0.0.1.0 (2025-01-03)</h3>
+<ul class="simple">
+<li>[ADD] Creat a V.16.</li>
+<li>[ADD] Documents de comanda i pressupost de compra.</li>
+<li>[ADD] Emails de comanda i pressupost de compra.</li>
+</ul>
+</div>
+<div class="section" id="section-2">
+<h3>16.0.1.2.0 (2025-01-03)</h3>
+<ul class="simple">
+<li>[ADD] Afegir data d'arribada esperada a comanda de compra.</li>
+</ul>
+</div>
+<div class="section" id="section-3">
+<h3>16.0.1.3.1 (2025-07-04)</h3>
+<ul class="simple">
+<li>[ADD] Integració de la pestanya “Access” i checkbox per a proveïdors.</li>
+</ul>
+</div>
+<div class="section" id="section-4">
+<h3>16.0.1.3.2 (2025-07-04)</h3>
+<ul class="simple">
+<li>[ADD] <strong>Seguretat</strong>: afegits grups de permisos “Provider Password Reader” i “Provider Password Manager” per controlar qui pot visualitzar i modificar les contrasenyes.</li>
+</ul>
+</div>
+<div class="section" id="section-5">
+<h3>16.0.1.3.3 (2025-08-04)</h3>
+<ul class="simple">
+<li>[FIX] Substituida la classe deprecated <tt class="docutils literal"><span class="pre">table-condensed</span></tt> per <tt class="docutils literal"><span class="pre">table-sm</span></tt> de Bootstrap 4 en plantilla <tt class="docutils literal">views/B10_purchase_quotation_report.xml</tt>.</li>
+</ul>
+</div>
+<div class="section" id="section-6">
+<h3>16.0.1.3.4 (2025-10-22)</h3>
+<ul class="simple">
+<li>[FIX] Correcció d'error en camp de company primary color.</li>
+</ul>
+</div>
+<div class="section" id="section-7">
+<h3>16.0.1.3.5 (2025-11-28)</h3>
+<ul class="simple">
+<li>[FIX] Mostra la companyia del document en lloc de la de l'usuari en les plantilles de correu (per compatibilitat amb multiempresa). Les plantilles existents són reemplaçades en actualitzar.</li>
+</ul>
+</div>
+<div class="section" id="section-8">
+<h3>16.0.1.3.6 (2026-04-07)</h3>
+<ul class="simple">
+<li>[IMP] Evita avisos diversos relacionats amb el format de les plantilles de comanda i pressupost de compra.</li>
+</ul>
+</div>
+<div class="section" id="section-9">
+<h3>16.0.2.0.0 (2026-12-10)</h3>
+<ul class="simple">
+<li>[REF] Elimina la funcionalitat d’accessos de proveïdor, reemplaçant‐la per la de credencials de contacte oferida pel mòdul Contactes de Batista10. Si existeixen proveïdors amb accessos existents, són migrats a credencials de contacte en actualitzar el mòdul.</li>
+</ul>
+</div>
+</div>
+<div class="section" id="credits">
+<h2>Crèdits</h2>
+<div class="section" id="autors">
+<h3>Autors</h3>
+<ul class="simple">
+<li>Batista10 (<a class="reference external" href="https://batista10.cat/">https://batista10.cat/</a>)</li>
+</ul>
+</div>
+<div class="section" id="contribuidors">
+<h3>Contribuïdors</h3>
+<ul class="simple">
+<li>Marc Tormo i Bochaca &lt;<a class="reference external" href="mailto:marc&#64;batista10.cat">marc&#64;batista10.cat</a>&gt; (<a class="reference external" href="https://www.batista10.cat">https://www.batista10.cat</a>)</li>
+<li>Joan Llimiñana i Sabaté &lt;<a class="reference external" href="mailto:joan&#64;batista10.cat">joan&#64;batista10.cat</a>&gt; (<a class="reference external" href="https://www.batista10.cat">https://www.batista10.cat</a>)</li>
+<li>Pol Comas i Romero &lt;<a class="reference external" href="mailto:pol&#64;batista10.cat">pol&#64;batista10.cat</a>&gt; (<a class="reference external" href="https://www.batista10.cat">https://www.batista10.cat</a>)</li>
+<li>Ivan Vilata i Balaguer &lt;<a class="reference external" href="mailto:ivan&#64;batista10.cat">ivan&#64;batista10.cat</a>&gt; (<a class="reference external" href="https://www.batista10.cat">https://www.batista10.cat</a>)</li>
+</ul>
+</div>
+<div class="section" id="altres-credits">
+<h3>Altres crèdits</h3>
+<p>El desenvolupament d’aquest mòdul ha estat finançat per:</p>
+<ul class="simple">
+<li>Batista10 (<a class="reference external" href="https://batista10.cat/">https://batista10.cat/</a>)</li>
+</ul>
+</div>
+<div class="section" id="mantenidors">
+<h3>Mantenidors</h3>
+<p>Aquest mòdul està mantingut per Batista10 (<a class="reference external" href="https://batista10.cat/">https://batista10.cat/</a>).</p>
+</div>
+</div>
+</div>
