@@ -775,15 +775,6 @@ msgstr ""
 "</table>"
 
 #. module: b10_purchases
-msgid "Access"
-msgstr "Accés"
-
-#. module: b10_purchases
-#: model:ir.model,name:b10_purchases.model_res_groups
-msgid "Access Groups"
-msgstr "Grups d'accés"
-
-#. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_quotation_document
 msgid ""
@@ -816,19 +807,6 @@ msgstr ""
 "dades per obtenir informació addicional o presentar una reclamació."
 
 #. module: b10_purchases
-#: model:ir.model.fields,field_description:b10_purchases.field_res_partner__x_is_provider_access
-#: model:ir.model.fields,field_description:b10_purchases.field_res_users__x_is_provider_access
-msgid "Accés al proveïdor"
-msgstr ""
-
-#. module: b10_purchases
-#: model:ir.model.fields,help:b10_purchases.field_res_partner__x_is_provider_access
-#: model:ir.model.fields,help:b10_purchases.field_res_users__x_is_provider_access
-msgid ""
-"Activa la pestanya d'accés per a les credencials de la plataforma del proveïdor"
-msgstr ""
-
-#. module: b10_purchases
 #: model:ir.actions.report,name:b10_purchases.B10_purchase_order_action
 msgid "B10 - Standard purchase order"
 msgstr "Comanda de compra estàndard"
@@ -844,18 +822,6 @@ msgid "Contact"
 msgstr "Contacte"
 
 #. module: b10_purchases
-#: model:ir.model.fields,field_description:b10_purchases.field_res_partner__x_provider_pwd
-#: model:ir.model.fields,field_description:b10_purchases.field_res_users__x_provider_pwd
-msgid "Contrasenya"
-msgstr ""
-
-#. module: b10_purchases
-#: model:ir.model.fields,help:b10_purchases.field_res_partner__x_provider_pwd
-#: model:ir.model.fields,help:b10_purchases.field_res_users__x_provider_pwd
-msgid "Contrasenya per a la plataforma del proveïdor"
-msgstr ""
-
-#. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_quotation_document
 msgid "Description"
@@ -868,31 +834,6 @@ msgid "Email:"
 msgstr "Correu electrònic:"
 
 #. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "Enable the Access tab for supplier platform credentials"
-msgstr ""
-"Activa la pestanya d'accés per a les credencials de la plataforma del proveïdor"
-
-#. module: b10_purchases
-#: model:ir.model.fields,field_description:b10_purchases.field_res_partner__x_provider_pwd_encrypted
-#: model:ir.model.fields,field_description:b10_purchases.field_res_users__x_provider_pwd_encrypted
-msgid "Encrypted Provider Password"
-msgstr "Contrasenya del proveïdor xifrada"
-
-#. module: b10_purchases
-#: model:ir.model.fields,help:b10_purchases.field_res_partner__x_provider_user
-#: model:ir.model.fields,help:b10_purchases.field_res_users__x_provider_user
-msgid "Inici de sessió per a la plataforma del proveïdor"
-msgstr ""
-
-#. module: b10_purchases
-#: model:ir.model.fields,field_description:b10_purchases.field_res_partner__x_provider_user
-#: model:ir.model.fields,field_description:b10_purchases.field_res_users__x_provider_user
-msgid "Nom d'usuari"
-msgstr ""
-
-#. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 msgid "Order Date:"
 msgstr "Data de la comanda:"
@@ -901,18 +842,6 @@ msgstr "Data de la comanda:"
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 msgid "Order:"
 msgstr "Comanda:"
-
-#. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "Password"
-msgstr "Contrasenya"
-
-#. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "Password for the supplier platform"
-msgstr "Contrasenya per a la plataforma del proveïdor"
 
 #. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
@@ -926,22 +855,10 @@ msgid "Planned Date:"
 msgstr "Data prevista:"
 
 #. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "Platform URL"
-msgstr "URL de la plataforma"
-
-#. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_quotation_document
 msgid "Price"
 msgstr "Preu"
-
-#. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "Provider Access"
-msgstr "Accés al proveïdor"
 
 #. module: b10_purchases
 #: model:ir.model,name:b10_purchases.model_purchase_order
@@ -987,59 +904,16 @@ msgid "Tel:"
 msgstr ""
 
 #. module: b10_purchases
-#: model:ir.model.fields,field_description:b10_purchases.field_res_partner__x_provider_url
-#: model:ir.model.fields,field_description:b10_purchases.field_res_users__x_provider_url
-msgid "URL de la plataforma"
-msgstr ""
-
-#. module: b10_purchases
-#: model:ir.model.fields,help:b10_purchases.field_res_partner__x_provider_url
-#: model:ir.model.fields,help:b10_purchases.field_res_users__x_provider_url
-msgid "URL de la plataforma del proveïdor"
-msgstr ""
-
-#. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "URL of the supplier platform"
-msgstr "URL de la plataforma del proveïdor"
-
-#. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_quotation_document
 msgid "Unit Price"
 msgstr "Preu unitari"
 
 #. module: b10_purchases
-#: model:ir.model,name:b10_purchases.model_res_users
-msgid "User"
-msgstr "Usuari"
-
-#. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "User login for the supplier platform"
-msgstr "Inici de sessió per a la plataforma del proveïdor"
-
-#. module: b10_purchases
-#. odoo-python
-#: code:addons/b10_purchases/models/supplierPlatformb10.py:0
-msgid "Username"
-msgstr "Nom d'usuari"
-
-#. module: b10_purchases
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:b10_purchases.B10_purchase_quotation_document
 msgid "VAT:"
 msgstr "IVA:"
-
-#. module: b10_purchases
-msgid "https://example.com"
-msgstr "https://exemple.com"
-
-#. module: b10_purchases
-msgid "user@example.com"
-msgstr "usuari@exemple.com"
 
 #. module: b10_purchases
 #: model:mail.template,subject:b10_purchases.comanda_email_template
