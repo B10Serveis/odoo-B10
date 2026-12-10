@@ -1,10 +1,10 @@
 {
     "name": "Batista10 - Purchases",
-    "summary": """Personalització de compres Batista10""",
+    "summary": "Personalitzacions de compres B10",
     "author": "Batista10",
-    "website": "https://www.batista10.cat",
+    "website": "https://batista10.cat/",
     "category": "Personalization",
-    "version": "18.0.1.2.0",
+    "version": "18.0.2.0.0",
     "depends": [
         "base",
         "purchase",
@@ -12,6 +12,7 @@
         "contacts",
         "l10n_es_partner",
         "l10n_es_partner_mercantil",
+        "b10_contacts",
         "b10_mail",
     ],
     "license": "AGPL-3",
