@@ -592,18 +592,6 @@ msgid "Email:"
 msgstr "Correo"
 
 #. module: B10_purchases
-#: model:ir.model.fields,help:B10_purchases.field_res_partner__x_is_provider_access
-#: model:ir.model.fields,help:B10_purchases.field_res_users__x_is_provider_access
-msgid "Enable the Access tab for supplier platform credentials"
-msgstr "Habilitar la pestaña Acceso para las credenciales de la plataforma del proveedor"
-
-#. module: B10_purchases
-#: model:ir.model.fields,field_description:B10_purchases.field_res_partner__x_provider_pwd_encrypted
-#: model:ir.model.fields,field_description:B10_purchases.field_res_users__x_provider_pwd_encrypted
-msgid "Encrypted Provider Password"
-msgstr "Contraseña de proveedor cifrada"
-
-#. module: B10_purchases
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_order_document
 msgid "Order Date:"
 msgstr "Fecha pedido:"
@@ -612,18 +600,6 @@ msgstr "Fecha pedido:"
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_order_document
 msgid "Order:"
 msgstr "Pedido:"
-
-#. module: B10_purchases
-#: model:ir.model.fields,field_description:B10_purchases.field_res_partner__x_provider_pwd
-#: model:ir.model.fields,field_description:B10_purchases.field_res_users__x_provider_pwd
-msgid "Password"
-msgstr "Contraseña"
-
-#. module: B10_purchases
-#: model:ir.model.fields,help:B10_purchases.field_res_partner__x_provider_pwd
-#: model:ir.model.fields,help:B10_purchases.field_res_users__x_provider_pwd
-msgid "Password for the supplier platform"
-msgstr "Contraseña para la plataforma del proveedor"
 
 #. module: B10_purchases
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_order_document
@@ -637,22 +613,10 @@ msgid "Planned Date:"
 msgstr "Llegada esperada:"
 
 #. module: B10_purchases
-#: model:ir.model.fields,field_description:B10_purchases.field_res_partner__x_provider_url
-#: model:ir.model.fields,field_description:B10_purchases.field_res_users__x_provider_url
-msgid "Platform URL"
-msgstr "URL de la plataforma\""
-
-#. module: B10_purchases
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_quotation_document
 msgid "Price"
 msgstr "Precio"
-
-#. module: B10_purchases
-#: model:ir.model.fields,field_description:B10_purchases.field_res_partner__x_is_provider_access
-#: model:ir.model.fields,field_description:B10_purchases.field_res_users__x_is_provider_access
-msgid "Provider Access"
-msgstr "Acceso del proveedor"
 
 #. module: B10_purchases
 #: model:mail.template,report_name:B10_purchases.comanda_email_template
@@ -713,28 +677,10 @@ msgid "Tel:"
 msgstr "Telefono"
 
 #. module: B10_purchases
-#: model:ir.model.fields,help:B10_purchases.field_res_partner__x_provider_url
-#: model:ir.model.fields,help:B10_purchases.field_res_users__x_provider_url
-msgid "URL of the supplier platform"
-msgstr "URL de la plataforma del proveedor"
-
-#. module: B10_purchases
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_order_document
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_quotation_document
 msgid "Unit Price"
 msgstr "Precio Unitario"
-
-#. module: B10_purchases
-#: model:ir.model.fields,help:B10_purchases.field_res_partner__x_provider_user
-#: model:ir.model.fields,help:B10_purchases.field_res_users__x_provider_user
-msgid "User login for the supplier platform"
-msgstr "Inicio de sesión para la plataforma del proveedor"
-
-#. module: B10_purchases
-#: model:ir.model.fields,field_description:B10_purchases.field_res_partner__x_provider_user
-#: model:ir.model.fields,field_description:B10_purchases.field_res_users__x_provider_user
-msgid "Username"
-msgstr "Nombre de usuario"
 
 #. module: B10_purchases
 #: model_terms:ir.ui.view,arch_db:B10_purchases.B10_purchase_order_document
