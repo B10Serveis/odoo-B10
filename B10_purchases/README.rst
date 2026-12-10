@@ -1,18 +1,17 @@
-=====================
-B10 Purchases
-=====================
+===================
+Batista10 - Compres
+===================
 
 Mòdul de compres de Batista10:
 
 * Plantilles d'email de compres.
 * Dissenys d'impressió de pressupost de compra i comanda de compra.
 
-Usage
-=====
+Forma d’ús
+==========
 
-To use this module, you need to:
-
-**Instal·lació de field_encryption:**
+Instal·lació de field_encryption
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el camp de contrasenya de proveïdor.
 
@@ -23,7 +22,7 @@ El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el cam
       cd /ruta/al/teu/addons
       git clone https://github.com/ShahAlamSumon/field_encryption.git
 
-2. Afegeix `field_encryption` al teu `addons_path` del `odoo.conf`:
+2. Afegeix ``field_encryption`` al teu ``addons_path`` del ``odoo.conf``:
 
    .. code-block:: ini
 
@@ -37,14 +36,14 @@ El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el cam
       [options]
       server_wide_modules = web,web_kanban_gauge,field_encryption
 
-4. Reinicia Odoo. Cada base de dades desa el paràmetre `field_encryption.key_path`, que apunta al fitxer global `conf/field_encryption.key`. El mòdul crea aquest fitxer automàticament; no el moguis ni el regeneris.
+4. Reinicia Odoo. Cada base de dades desa el paràmetre ``field_encryption.key_path``, que apunta al fitxer global ``conf/field_encryption.key``. El mòdul crea aquest fitxer automàticament; no el moguis ni el regeneris.
 
 5. En una instal·lació existent, actualitza **field_encryption** en cada base de dades perquè la migració torni a xifrar les dades amb la clau nova sense perdre'n el contingut.
 
-Un cop fet això, podràs instal·lar **B10 Purchases** amb la funcionalitat d’encriptació activada.
+Un cop fet això, podràs instal·lar **Batista10 - Compres** amb la funcionalitat d’encriptació activada.
 
-Changelog
-=========
+Historial de canvis
+===================
 
 17.0.0.1.0 (2025-01-15)
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -71,42 +70,47 @@ Changelog
 17.0.1.3.2 (2025-07-04)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-* [ADD] **Security**: afegits grups de permisos “Provider Password Reader” i “Provider Password Manager” per controlar qui pot visualitzar i modificar les contrasenyes.
+* [ADD] **Seguretat**: afegits grups de permisos “Provider Password Reader” i “Provider Password Manager” per controlar qui pot visualitzar i modificar les contrasenyes.
 
 17.0.1.3.3 (2025-10-03)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-* [FIX] Camp de contrasenya editable o no en vista de proveïdor segons grups.
+* [FIX] Substituida la classe deprecated ``table-condensed`` per ``table-sm`` de Bootstrap 4 en plantilla ``views/B10_purchase_quotation_report.xml``.
 
 17.0.1.3.4 (2025-11-28)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [FIX] Mostra la companyia del document en lloc de la de l'usuari en les plantilles de correu (per compatibilitat amb multiempresa). Les plantilles existents són reemplaçades en actualitzar.
 
-Credits
+17.0.2.0.0 (2026-12-15)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Elimina la funcionalitat d’accessos de proveïdor, reemplaçant‐la per la de credencials de contacte oferida pel mòdul Contactes de Batista10. Si existeixen proveïdors amb accessos existents, són migrats a credencials de contacte en actualitzar el mòdul.
+
+Crèdits
 =======
 
-Authors
-~~~~~~~
+Autors
+~~~~~~
 
-* Batista10
+* Batista10 (https://batista10.cat/)
 
-Contributors
-~~~~~~~~~~~~
+Contribuïdors
+~~~~~~~~~~~~~
 
 * Marc Tormo i Bochaca <marc@batista10.cat> (https://www.batista10.cat)
 * Joan Llimiñana i Sabaté <joan@batista10.cat> (https://www.batista10.cat)
 * Pol Comas i Romero <pol@batista10.cat> (https://www.batista10.cat)
 * Ivan Vilata i Balaguer <ivan@batista10.cat> (https://www.batista10.cat)
 
-Other credits
-~~~~~~~~~~~~~
+Altres crèdits
+~~~~~~~~~~~~~~
 
-The development of this module has been financially supported by:
+El desenvolupament d’aquest mòdul ha estat finançat per:
 
-* Batista10
+* Batista10 (https://batista10.cat/)
 
-Maintainers
+Mantenidors
 ~~~~~~~~~~~
 
-This module is maintained by Batista10.
+Aquest mòdul està mantingut per Batista10 (https://batista10.cat/).
