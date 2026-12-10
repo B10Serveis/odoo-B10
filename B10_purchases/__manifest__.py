@@ -21,7 +21,6 @@
         "report/B10_purchase_order.xml",
         "report/B10_purchase_quotation_report.xml",
         "report/B10_purchase_quotation.xml",
-        "views/b10_supplier_platform.xml",
         "views/B10_purchase_quotation_email.xml",
         "views/B10_purchase_order_email.xml",
     ],

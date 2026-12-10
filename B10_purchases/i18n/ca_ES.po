@@ -543,7 +543,6 @@ msgstr ""
 "        "
 
 #. module: B10_purchases
-#: model_terms:ir.ui.view,arch_db:B10_purchases.view_partner_form_b10_purchases
 msgid "Access"
 msgstr "Accés"
 
@@ -730,12 +729,10 @@ msgid "VAT:"
 msgstr "NIF:"
 
 #. module: B10_purchases
-#: model_terms:ir.ui.view,arch_db:B10_purchases.view_partner_form_b10_purchases
 msgid "https://example.com"
 msgstr "https://example.com"
 
 #. module: B10_purchases
-#: model_terms:ir.ui.view,arch_db:B10_purchases.view_partner_form_b10_purchases
 msgid "user@example.com"
 msgstr "usuari@example.com"
 
