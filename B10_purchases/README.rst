@@ -1,18 +1,17 @@
-=====================
-B10 Purchases
-=====================
+===================
+Batista10 - Compres
+===================
 
 Mòdul de compres de Batista10:
 
 * Plantilles d'email de compres.
 * Dissenys d'impressió de pressupost de compra i comanda de compra.
 
-Usage
-=====
+Forma d’ús
+==========
 
-To use this module, you need to:
-
-**Instal·lació de field_encryption:**
+Instal·lació de field_encryption
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el camp de contrasenya de proveïdor.
 
@@ -23,7 +22,7 @@ El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el cam
       cd /ruta/al/teu/addons
       git clone https://github.com/ShahAlamSumon/field_encryption.git
 
-2. Afegeix `field_encryption` al teu `addons_path` del `odoo.conf`:
+2. Afegeix ``field_encryption`` al teu ``addons_path`` del ``odoo.conf``:
 
    .. code-block:: ini
 
@@ -44,7 +43,7 @@ El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el cam
       from cryptography.fernet import Fernet
       Fernet.generate_key().decode()
 
-5. Afig la clau generada al `odoo.conf`:
+5. Afig la clau generada al ``odoo.conf``:
 
    .. code-block:: ini
 
@@ -53,10 +52,10 @@ El mòdul **field_encryption** és requereix per emmagatzemar i desxifrar el cam
 
 6. Reinicia Odoo i comprova que el mòdul **field_encryption** aparegui a la llista d’Apps.
 
-Un cop fet això, podràs instal·lar **B10 Purchases** amb la funcionalitat d’encriptació activada.
+Un cop fet això, podràs instal·lar **Batista10 - Compres** amb la funcionalitat d’encriptació activada.
 
-Changelog
-=========
+Historial de canvis
+===================
 
 16.0.0.1.0 (2025-01-03)
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -78,13 +77,12 @@ Changelog
 16.0.1.3.2 (2025-07-04)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-* [ADD] **Security**: afegits grups de permisos “Provider Password Reader” i “Provider Password Manager” per controlar qui pot visualitzar i modificar les contrasenyes.
+* [ADD] **Seguretat**: afegits grups de permisos “Provider Password Reader” i “Provider Password Manager” per controlar qui pot visualitzar i modificar les contrasenyes.
 
 16.0.1.3.3 (2025-08-04)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-* [FIX] Substituida la classe deprecated `table-condensed` per `table-sm` de Bootstrap 4 en:
-  - plantilla `views/B10_purchase_quotation_report.xml`
+* [FIX] Substituida la classe deprecated ``table-condensed`` per ``table-sm`` de Bootstrap 4 en plantilla ``views/B10_purchase_quotation_report.xml``.
 
 16.0.1.3.4 (2025-10-22)
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -101,29 +99,35 @@ Changelog
 
 * [IMP] Evita avisos diversos relacionats amb el format de les plantilles de comanda i pressupost de compra.
 
-Credits
+16.0.2.0.0 (2026-12-10)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Elimina la funcionalitat d’accessos de proveïdor, reemplaçant‐la per la de credencials de contacte oferida pel mòdul Contactes de Batista10. Si existeixen proveïdors amb accessos existents, són migrats a credencials de contacte en actualitzar el mòdul.
+
+Crèdits
 =======
 
-Authors
-~~~~~~~
+Autors
+~~~~~~
 
-* Batista10
+* Batista10 (https://batista10.cat/)
 
-Contributors
-~~~~~~~~~~~~
+Contribuïdors
+~~~~~~~~~~~~~
 
 * Marc Tormo i Bochaca <marc@batista10.cat> (https://www.batista10.cat)
 * Joan Llimiñana i Sabaté <joan@batista10.cat> (https://www.batista10.cat)
 * Pol Comas i Romero <pol@batista10.cat> (https://www.batista10.cat)
+* Ivan Vilata i Balaguer <ivan@batista10.cat> (https://www.batista10.cat)
 
-Other credits
-~~~~~~~~~~~~~
+Altres crèdits
+~~~~~~~~~~~~~~
 
-The development of this module has been financially supported by:
+El desenvolupament d’aquest mòdul ha estat finançat per:
 
-* Batista10
+* Batista10 (https://batista10.cat/)
 
-Maintainers
+Mantenidors
 ~~~~~~~~~~~
 
-This module is maintained by Batista10.
+Aquest mòdul està mantingut per Batista10 (https://batista10.cat/).
