@@ -23,6 +23,5 @@
         "report/B10_purchase_quotation.xml",
         "views/B10_purchase_quotation_email.xml",
         "views/B10_purchase_order_email.xml",
-        "views/B10_supplier_platform.xml",
     ],
 }
