@@ -80,7 +80,9 @@ El mòdul posa a la vostra disposició l'entrada de menú *Facturació/Informes/
 * Dades dels clients: fitxer amb format CSV que inclou informació dels clients de Damm (dades de *Facturació/Clients/Clients*). Format Damm v4.
 * Condicions comercials: fitxer amb format CSV que inclou informació de les tarifes de venda dels clients de Damm (dades de *Vendes/Productes/Tarifes de preus*). Format Damm v4.
 
-Tots els fitxers d'informe resultants empren la codificació UTF-8. Els fitxers CSV no inclouen capçalera i empren ``[`` com a caràcter separador de camp, sense caràcter delimitador de cadenes.
+També està disponible l'informe *Facturació/Informes/Damm/Vendes i descomptes per mes*. Permet consultar les línies de factures i abonaments validats de la companyia seleccionada, dins del rang de dates indicat, que corresponen a productes de Damm. L'informe mostra la data, el número de comanda, les dades del producte, la quantitat, el preu i els descomptes, així com el subtotal i el total. La vista agrupa les línies per mes i permet descarregar-les en un fitxer Excel amb subtotals mensuals. Els abonaments es mostren amb imports i quantitats negatius.
+
+Els fitxers dels informes per a enviar a Damm empren la codificació UTF-8. Els fitxers CSV no inclouen capçalera i empren ``[`` com a caràcter separador de camp, sense caràcter delimitador de cadenes.
 
 Changelog
 =========
@@ -118,6 +120,11 @@ Changelog
   també quan la factura correspon a un contacte d'una empresa.
 * [FIX] Les condicions comercials conserven tots els clients d'una mateixa tarifa.
 * [IMP] Proves dels tres informes, abonaments i entorns multiempresa.
+
+16.0.1.1.0 (2026-12-03)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [IMP] Nou informe de vendes i descomptes per mes, consultable a Odoo i descarregable en Excel.
 
 Bug Tracker
 ===========

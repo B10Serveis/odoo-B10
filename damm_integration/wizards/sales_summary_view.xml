@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Batista10
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+
+<odoo>
+    <record id="view_damm_sales_summary_wizard" model="ir.ui.view">
+        <field name="name">damm.sales.summary.wizard.form</field>
+        <field name="model">damm.sales.summary.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Vendes i descomptes per mes">
+                <group>
+                    <field name="date_start"/>
+                    <field name="date_end"/>
+                </group>
+                <footer>
+                    <button type="object" name="action_view_report"
+                            string="Visualitza l'informe" class="btn-primary"/>
+                    <button type="object" name="action_download_excel"
+                            string="Descarrega Excel"/>
+                    <button special="cancel" string="Tanca"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_damm_sales_summary_wizard" model="ir.actions.act_window">
+        <field name="name">Vendes i descomptes per mes</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">damm.sales.summary.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_damm_sales_summary_wizard"/>
+        <field name="target">new</field>
+    </record>
+
+    <record id="view_damm_sales_summary_tree" model="ir.ui.view">
+        <field name="name">damm.sales.summary.line.tree</field>
+        <field name="model">damm.sales.summary.line</field>
+        <field name="arch" type="xml">
+            <tree string="Vendes i descomptes per mes" create="false" delete="false" limit="1000">
+                <field name="date"/>
+                <field name="wizard_id" invisible="1"/>
+                <field name="order_number"/>
+                <field name="category"/>
+                <field name="product_name"/>
+                <field name="default_code"/>
+                <field name="quantity" sum="Quantitat"/>
+                <field name="currency_id" invisible="1"/>
+                <field name="price_unit"/>
+                <field name="discount_percent"/>
+                <field name="discount_total" sum="Descompte línia"/>
+                <field name="subtotal" sum="Subtotal"/>
+                <field name="total" sum="Total"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_damm_sales_summary_search" model="ir.ui.view">
+        <field name="name">damm.sales.summary.line.search</field>
+        <field name="model">damm.sales.summary.line</field>
+        <field name="arch" type="xml">
+            <search string="Vendes i descomptes">
+                <field name="date"/>
+                <field name="order_number"/>
+                <field name="product_name"/>
+                <field name="default_code"/>
+                <filter name="group_by_month" string="Mes"
+                        context="{'group_by': 'date:month'}"/>
+            </search>
+        </field>
+    </record>
+
+    <menuitem id="menu_action_damm_sales_summary_wizard"
+              name="Vendes i descomptes per mes"
+              parent="damm_integration.menu_damm_reports"
+              action="action_damm_sales_summary_wizard"
+              sequence="20"/>
+</odoo>

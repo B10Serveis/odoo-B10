@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_damm_sales_summary_wizard,Access Damm sales summary wizard,model_damm_sales_summary_wizard,res_groups_damm_integration,1,1,1,1
+access_damm_sales_summary_line,Access Damm sales summary lines,model_damm_sales_summary_line,res_groups_damm_integration,1,1,1,1

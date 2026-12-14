@@ -3,7 +3,7 @@
 {
     "name": "Integració amb Damm",
     "summary": "Integració de dades amb Damm",
-    "version": "16.0.1.0.0",
+    "version": "16.0.1.1.0",
     "development_status": "Beta",
     "category": "Sales",
     "website": "https://batista10.cat/",
@@ -30,8 +30,10 @@ En particular, permet generar els següents informes en el format necessari per 
     "data": [
         "security/groups.xml",
         "security/ir.model.access.csv",
+        "security/sales_summary/ir.model.access.csv",
         "views/res_company_view.xml",
         "views/res_config_settings_view.xml",
         "wizards/reports_view.xml",
+        "wizards/sales_summary_view.xml",
     ],
 }
