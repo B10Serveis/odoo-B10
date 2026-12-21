@@ -35,3 +35,4 @@ from . import res_partner_bank
 from . import res_config_settings
 from . import account_invoice_report
 from . import account_journal
+from . import account_payment_method
