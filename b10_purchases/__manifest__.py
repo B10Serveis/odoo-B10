@@ -4,7 +4,7 @@
     "author": "Batista10",
     "website": "https://batista10.cat/",
     "category": "Personalization",
-    "version": "18.0.2.0.0",
+    "version": "18.0.2.0.1",
     "depends": [
         "base",
         "purchase",
