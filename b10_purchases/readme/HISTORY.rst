@@ -1,8 +1,3 @@
-19.0.1.0.0 (2026-11-24)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [MIG] Migrated to Odoo 19.0.
-
 18.0.1.0.0 (2025-08-05)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -29,3 +24,13 @@
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Elimina la dependència de ``b10_settings_hub``.
+
+19.0.1.0.0 (2026-11-24)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [MIG] Migrated to Odoo 19.0.
+
+19.0.1.0.1 (2026-12-29)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [FIX] Elimina assignació de grup a categoria oculta, que ja no funciona en Odoo 19.
