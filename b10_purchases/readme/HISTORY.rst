@@ -29,3 +29,9 @@
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [REF] Elimina la funcionalitat d’accessos de proveïdor, reemplaçant‐la per la de credencials de contacte oferida pel mòdul Contactes de Batista10. Si existeixen proveïdors amb accessos existents, són migrats a credencials de contacte en actualitzar.
+
+
+18.0.2.0.1 (2027-01-02)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [FIX] Elimina la vista antiga d’accés a proveïdors.
